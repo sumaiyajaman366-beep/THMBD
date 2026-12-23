@@ -1,0 +1,1 @@
+Paste qwen2.5-3b-instruct-q4_k_m.gguf into this models folder. Move the old TinyLlama GGUF out first so only the Qwen GGUF remains.

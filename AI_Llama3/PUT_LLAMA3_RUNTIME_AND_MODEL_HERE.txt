@@ -1,0 +1,2 @@
+Place your Llama 3 llama.cpp runtime here.
+Required: llama-cli.exe (or bin/llama-cli.exe), all required DLL files, and exactly one .gguf model in this folder's models/ directory.

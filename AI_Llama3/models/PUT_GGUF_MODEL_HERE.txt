@@ -1,0 +1,2 @@
+Copy exactly one Llama 3 .gguf model file into this folder.
+The program detects the .gguf file automatically; no fixed filename is required.

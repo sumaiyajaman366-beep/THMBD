@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+  <FileVersion major="1" minor="6" />
+  <Project>
+    <Option title="HSBD_Hospital_System_BD" />
+    <Option pch_mode="2" />
+    <Option compiler="gcc" />
+    <Build>
+      <Target title="Debug">
+        <Option output="bin/Debug/HSBD" prefix_auto="1" extension_auto="1" />
+        <Option object_output="obj/Debug/" />
+        <Option type="1" />
+        <Option compiler="gcc" />
+        <Compiler><Add option="-std=c99" /><Add option="-Wall" /><Add option="-Wextra" /><Add option="-Wpedantic" /><Add option="-g" /></Compiler>
+        <Linker><Add library="m" /></Linker>
+      </Target>
+      <Target title="Release">
+        <Option output="bin/Release/HSBD" prefix_auto="1" extension_auto="1" />
+        <Option object_output="obj/Release/" />
+        <Option type="1" />
+        <Option compiler="gcc" />
+        <Compiler><Add option="-std=c99" /><Add option="-Wall" /><Add option="-Wextra" /><Add option="-Wpedantic" /><Add option="-O2" /></Compiler>
+        <Linker><Add library="m" /></Linker>
+      </Target>
+    </Build>
+    <Unit filename="common.h" />
+    <Unit filename="main.c"><Option compilerVar="CC" /></Unit>
+    <Unit filename="Member1/member1.h" />
+    <Unit filename="Member1/member1.c"><Option compilerVar="CC" /></Unit>
+    <Unit filename="Member2/member2.h" />
+    <Unit filename="Member2/member2.c"><Option compilerVar="CC" /></Unit>
+    <Unit filename="Member3/member3.h" />
+    <Unit filename="Member3/member3.c"><Option compilerVar="CC" /></Unit>
+    <Unit filename="README_Bangla.txt" />
+    <Unit filename="TEST_REPORT.txt" />
+    <Unit filename="run_full_acceptance_tests.py" />
+  </Project>
+</CodeBlocks_project_file>
